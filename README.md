@@ -1,17 +1,4 @@
-# Blood Bank Management System
-![developer](https://img.shields.io/badge/Developed%20By%20%3A-Sumit%20Kumar-red)
----
-## Screenshots
-### Homepage
-![homepage snap](https://github.com/sumitkumar1503/bloodbankmanagement/blob/master/static/screenshot/homepage.png?raw=true)
-### Admin Dashboard
-![dashboard snap](https://github.com/sumitkumar1503/bloodbankmanagement/blob/master/static/screenshot/admindashboard.png?raw=true)
-### Blood Donation 
-![invoice snap](https://github.com/sumitkumar1503/bloodbankmanagement/blob/master/static/screenshot/blooddonation.png?raw=true)
-### Blood Request
-![doctor snap](https://github.com/sumitkumar1503/bloodbankmanagement/blob/master/static/screenshot/bloodrequest.png?raw=true)
-### Logout
-![doctor snap](https://github.com/sumitkumar1503/bloodbankmanagement/blob/master/static/screenshot/logout.png?raw=true)
+
 ---
 ## Functions
 
@@ -42,10 +29,6 @@ py manage.py createsuperuser
 - Donor can see number of blood request Made, Approved, Pending, Rejected by Admin on their dashboard.
 > **_NOTE:_**  Donor can donate blood and can also request for blood.
 
-
-
-
-
 ### Patient
 - Create account (No Approval Required By Admin, Can Login After Signup)
 - After Login, Can see number of blood request Made, Approved, Pending, Rejected by Admin on their dashboard.
@@ -55,9 +38,10 @@ py manage.py createsuperuser
 ---
 
 ## HOW TO RUN THIS PROJECT
-- Install Python(3.7.6) (Dont Forget to Tick Add to Path while installing Python)
-- Download This Project Zip Folder and Extract it
-- Move to project folder in Terminal. Then run following Commands :
+- Install Python (Dont Forget to Tick Add to Path while installing Python)
+- Open the terminal and navigate to the project folder :
+
+Run the following commands:
 
 ```
 python -m pip install -r requirements. txt
@@ -73,8 +57,5 @@ py manage.py runserver
 http://127.0.0.1:8000/
 ```
 
-
-## Feedback
-Any suggestion and feedback is welcome. You can message me on facebook
-- [Contact on Facebook](https://fb.com/sumit.luv)
-- [Subscribe my Channel LazyCoder On Youtube](https://youtube.com/lazycoders)
+Created By
+Afreen Arzu Ansari
